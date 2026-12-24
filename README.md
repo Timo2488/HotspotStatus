@@ -4,9 +4,9 @@ Menüleisten-App für iPhone-Hotspot, normales WLAN und Tailscale auf macOS 13+.
 
 <img src="Bilder/Vorschau.png" width="830" alt="HotspotStatus in der Menüleiste, hell und dunkel: iPhone-Hotspot, schwacher Empfang, WLAN, Verbindungssuche, Exit-Node aktiv, Tailscale getrennt">
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Unterst%C3%BCtze%20das%20Projekt-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/hoerspielbox)
-
 <img src="Bilder/Animation.gif" width="320" alt="Animation: rotes Suchlicht, Übergang zum Empfang, Exit-Node-Pfeil">
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Unterst%C3%BCtze%20das%20Projekt-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/hoerspielbox)
 
 ## Funktionen
 
